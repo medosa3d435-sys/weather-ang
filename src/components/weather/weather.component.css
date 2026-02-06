@@ -1,0 +1,61 @@
+main {
+  background-color: #fff;
+}
+/* From Uiverse.io by Bodyhc */
+
+.search input[type="text"] {
+
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.search button[type="submit"] {
+  background-color: #4e99e9;
+  color: #fff;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  top: 0;
+  right: 0;
+  transition: 0.9s ease;
+}
+
+.search button[type="submit"]:hover {
+  transform: scale(1.1);
+  color: rgb(255, 255, 255);
+  background-color: blue;
+}
+/* city css */
+
+.city-name {
+  margin: 25px auto;
+  background: rgba(255, 255, 255, 0.4); /* أبيض شفاف */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+}
+
+
+.city-name .station {
+
+  color: gray;
+}
+.day {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: bulr(10px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+
+
+}
+@media (max-width: 767.98px) {
+  .day {
+    width: 50%;
+    margin: 0 auto; /* عشان تبقى في النص */
+  }
+}

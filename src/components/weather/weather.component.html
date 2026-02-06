@@ -1,0 +1,47 @@
+<main>
+  <div class="container pt-4">
+    <nav class="d-flex justify-content-between align-items-center">
+      <div class="logo"><h1 class="">Weather</h1></div>
+      <div class="good-morning"><h3>Good morning</h3></div>
+    </nav>
+
+    <!-- From Uiverse.io by Bodyhc -->
+    <div
+      class="search w-50 d-inline-block position-relative align-items-center mt-5"
+    >
+      <input
+        placeholder="Search..."
+        class="w-100 p-2 border-0"
+        type="text"
+        [(ngModel)]="city"
+      />
+      <button type="submit" class="border-0 position-absolute" (click)="weather()">Go</button>
+    </div>
+
+    <div class="all-info" *ngIf="weatherdata">
+      <section class="section d-flex justify-content-center flex-column">
+        <div
+          class="city-name d-flex justify-content-center align-items-center flex-column p-3 w-50 w-md-100"
+        >
+          <h1 class="fs-1 fw-bold text-uppercase">{{weatherdata.name}}</h1>
+          <p class="temp fw-bold fs-2 pt-2">{{ weatherdata.main.temp | temperature:'c' }}</p>
+          <p class="station fs-3 pt-3 fw-bold">{{weatherdata.weather[0].main}}</p>
+        </div>
+        <div class="daies d-flex flex-column justify-content-around text-center flex-md-row">
+          <div class="day p-3 mt-3">
+            <h3 class="text-capitalize fs-2 pb-3">{{daies.list[5].dt_txt| date:' EEEE'}}</h3>
+            <p class="fs-2">{{daies.list[5].main.temp|temperature:'c'}}</p>
+          </div>
+          <div class="day p-3 mt-3">
+            <h3 class="text-capitalize fs-2 pb-3">{{daies.list[10].dt_txt| date:' EEEE'}}</h3>
+            <p class="fs-2">{{daies.list[10].main.temp|temperature:'c'}}</p>
+          </div>
+          <div class="day p-3 mt-3">
+            <h3 class="text-capitalize fs-2 pb-3">{{daies.list[21].dt_txt| date:' EEEE'}}</h3>
+            <p class="fs-2">{{daies.list[21].main.temp|temperature:'c'}}</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
